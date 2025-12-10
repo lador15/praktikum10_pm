@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  confetti: ^0.8.0  # Untuk efek confetti
+  confetti: ^0.8.0 
 
 dev_dependencies:
   flutter_test:

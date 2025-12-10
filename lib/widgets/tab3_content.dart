@@ -116,7 +116,7 @@ class Tab3Content extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'John Doe',
+                            'Marsa Dhiaulhaq Farras',
                             style: TextStyle(
                               fontSize: 18,
                               fontWeight: FontWeight.w700,

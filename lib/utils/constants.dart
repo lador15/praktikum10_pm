@@ -27,6 +27,22 @@ class AppConstants {
     Icons.settings_rounded,
   ];
 
+  // Bottom Navigation Items
+  static const List<Map<String, dynamic>> bottomNavItems = [
+    {'icon': Icons.home, 'label': 'Home'},
+    {'icon': Icons.search, 'label': 'Search'},
+    {'icon': Icons.notifications, 'label': 'Notifications'},
+    {'icon': Icons.person, 'label': 'Profile'},
+  ];
+
+  // AppBar Titles for main navigation
+  static const List<String> appBarTitles = [
+    'Modern Dashboard',
+    'Search',
+    'Notifications',
+    'Profile Settings',
+  ];
+
   // Tambahkan style untuk konsistensi
   static TextStyle titleStyle(Color color) {
     return TextStyle(
